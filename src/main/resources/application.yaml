@@ -1,0 +1,20 @@
+server:
+  port: 8001
+
+spring:
+  data:
+    mongodb:
+      database: project_gen_debug
+      host: api.picpic.site
+      port: 27017
+
+      username: pg
+      password: Pg123
+
+pwas:
+  baseurl: d:/
+  imagebaseurl: image/
+  mdbaseurl: md/
+
+spring.servlet.multipart.max-request-size: 209715201
+spring.servlet.multipart.max-file-size: 209715202
